@@ -1,0 +1,4 @@
+[custom.all.cooltester]
+type = "local"
+path = "."
+ipkg = "cooltester.ipkg"
